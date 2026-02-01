@@ -1,0 +1,63 @@
+body{
+    background-color: cadetblue;
+}
+.veri{
+    background-color: rgb(99, 236, 191);
+    height: 250px;
+    padding: 20px;
+    width: 350px;
+    border-radius: 25px;
+    margin: 50px auto;
+}
+h1{
+font-family: Arial, Helvetica, sans-serif;
+font-style: italic;
+text-align: center;
+
+}
+h3{
+    font-style: italic;
+    text-align: center;
+}
+.e{
+ height: 52px;
+ width: 50px;
+ border-radius: 20px;
+ background-color: rgb(99, 236, 191);
+ border-color: rgba(0, 224, 150, 0.877);
+ 
+}
+.but{
+    display: flex;
+    gap: 15px;
+    margin-left:60px ;
+}
+.VO{
+    background-color: red;
+    border: none;
+    height: 30px;
+    border-radius: 10px;
+    color: white;
+}
+.RE{
+    background-color: greenyellow;
+    border: none;
+    height: 40px;
+    border-radius: 10px;  
+    width: 50px; 
+    color: white;
+}
+.OTP{
+align-items: center;
+   margin-left:100px ;
+   margin-top: 20px;
+   display: flex;
+   gap:15px;
+}
+span{
+    color: rgb(58, 190, 207);
+}   
+.chick{
+margin-left:90px ;
+}
+

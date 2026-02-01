@@ -1,0 +1,45 @@
+ .fa-facebook{
+    font-size: 30px;
+    background-color: blue;
+    color: white;
+ }
+ .fa-whatsapp{
+    font-size: 30px;
+    background-color: black;
+    color: greenyellow;
+ }
+ .fa-instagram{
+    font-size: 30px;
+    background-color: palevioletred;  
+ }
+.fa-pinterest{
+font-size: 30px;
+background-color:crimson ;
+color: white;
+}
+.fa-tiktok{
+font-size: 30px;
+color:gray ;
+
+}
+.fa-youtube{
+font-size: 30px;
+color:red ;
+}
+.fa-image{
+font-size: 30px;
+background-color:rgb(221, 11, 53) ;
+}
+.fa-reddit{
+font-size: 30px;
+background-color:red ;
+color: white;
+}
+.fa-amazon{
+font-size: 30px;
+color: rgb(5, 5, 100);
+}
+.fa-airbnb{
+font-size: 30px;
+color:palevioletred ;
+}

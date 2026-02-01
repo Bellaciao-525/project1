@@ -1,0 +1,27 @@
+.container{
+    background: burlywood;
+    padding: 20px;
+    border-radius: 20px;
+    width: 250px;
+    margin: 50px auto;
+    position: relative;
+}
+input{
+    width: 100%;
+    height: 30px;
+    border: none;
+    padding-left: 40px;
+    box-sizing: border-box;
+position: relative;
+border-radius: 5pc;
+}
+.fa-circle-user{
+    position: absolute;
+    left: 22px;
+    bottom: 94px;
+}
+.fa-key{
+      position: absolute;
+    left: 22px;
+    bottom: 25px; 
+}

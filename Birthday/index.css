@@ -1,0 +1,59 @@
+ img{
+    width: 250px;
+    height: 250px;
+    border-radius:50%;
+    border: 9px solid #EFB0C9   ;
+
+} 
+body{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:#a2d2ff;
+}
+h2{
+    width:fit-content;
+    margin:10px;
+    padding: 8px 15px;
+     background: #EFB0C9 ;
+}
+p{
+     background: #EFB0C9 ;
+    width:fit-content;
+    padding: 8px 15px;
+}
+.section1 h3{
+    font-size: 50px;
+}
+.section1 h4{
+    font-size: 30px;
+}
+#img2{
+background-image: url(./image/birthday\ pic.webp);
+width: 500px;
+height: 500px;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+/* align-items: center; */
+margin-left: 23%;
+transition: 2s;
+}
+#img2:hover{
+background-image: url(./image/ayye-point.gif);
+/* width: 500px;
+height: 500px;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+align-items: center;
+margin-left: 23%;*/
+}
+
+.footer{
+    background: none;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 20px 0;
+}
